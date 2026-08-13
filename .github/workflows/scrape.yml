@@ -1,0 +1,60 @@
+name: Scheduled AI News Scraper
+
+on:
+  schedule:
+    - cron: '0 8 * * *'   # 8:00 AM UTC (Morning run)
+    - cron: '0 13 * * *'  # 1:00 PM UTC (Noon run)
+    - cron: '0 20 * * *'  # 8:00 PM UTC (Evening run)
+  workflow_dispatch:      # Allows manual triggers from GitHub interface with slot choice
+    inputs:
+      slot:
+        description: 'Broadcast Slot to run'
+        required: true
+        default: 'morning'
+        type: choice
+        options:
+          - morning
+          - noon
+          - evening
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+
+      - name: Determine Broadcast Slot
+        id: slot
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "SLOT=${{ github.event.inputs.slot }}" >> $GITHUB_ENV
+          else
+            HOUR=$(date -u +%H)
+            if [ "$HOUR" -ge 6 ] && [ "$HOUR" -lt 11 ]; then
+              echo "SLOT=morning" >> $GITHUB_ENV
+            elif [ "$HOUR" -ge 11 ] && [ "$HOUR" -lt 16 ]; then
+              echo "SLOT=noon" >> $GITHUB_ENV
+            else
+              echo "SLOT=evening" >> $GITHUB_ENV
+            fi
+          fi
+
+      - name: Execute Pipeline Script
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python main.py $SLOT

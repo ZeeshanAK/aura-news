@@ -1,0 +1,6 @@
+{
+  "name": "AI News Broadcaster",
+  "description": "An interactive dashboard for personalized AI news broadcasts delivered at chosen times, featuring news summaries, browser-based text-to-speech playbacks, and a comprehensive guide for free-tier local and cloud deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,166 @@
+[
+  {
+    "site": "MarkTechPost",
+    "rss": "https://www.marktechpost.com/feed/"
+  },
+  {
+    "site": "AI News",
+    "rss": "https://www.artificialintelligence-news.com/feed/"
+  },
+  {
+    "site": "TechCrunch AI",
+    "rss": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  {
+    "site": "MIT Technology Review AI",
+    "rss": "https://www.technologyreview.com/topic/artificial-intelligence/feed/"
+  },
+  {
+    "site": "The Verge AI",
+    "rss": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+  },
+  {
+    "site": "OpenAI News",
+    "rss": "https://openai.com/news/rss.xml"
+  },
+  {
+    "site": "Google AI Blog",
+    "rss": "https://blog.google/technology/ai/rss/"
+  },
+  {
+    "site": "Hugging Face Blog",
+    "rss": "https://huggingface.co/blog/feed.xml"
+  },
+  {
+    "site": "Last Week in AI",
+    "rss": "https://lastweekin.ai/feed"
+  },
+  {
+    "site": "Towards AI",
+    "rss": "https://towardsai.net/feed"
+  },
+  {
+    "site": "KDnuggets",
+    "rss": "https://www.kdnuggets.com/feed"
+  },
+  {
+    "site": "TopBots",
+    "rss": "https://www.topbots.com/feed/"
+  },
+  {
+    "site": "NVIDIA Technical Blog",
+    "rss": "https://blogs.nvidia.com/feed/"
+  },
+  {
+    "site": "DeepLearning.AI The Batch",
+    "rss": "https://www.deeplearning.ai/the-batch/feed/"
+  },
+  {
+    "site": "The Gradient",
+    "rss": "https://thegradient.pub/feed/"
+  },
+  {
+    "site": "arXiv cs.AI",
+    "rss": "https://rss.arxiv.org/rss/cs.AI"
+  },
+  {
+    "site": "VentureBeat AI",
+    "rss": "https://venturebeat.com/category/ai/feed/"
+  },
+  {
+    "site": "Ars Technica AI",
+    "rss": "https://arstechnica.com/ai/feed/"
+  },
+  {
+    "site": "Unite.AI",
+    "rss": "https://www.unite.ai/feed/"
+  },
+  {
+    "site": "Analytics India Magazine",
+    "rss": "https://analyticsindiamag.com/feed/"
+  },
+  {
+    "site": "Hugging Face Daily Papers",
+    "rss": "https://huggingface.co/papers.rss"
+  },
+  {
+    "site": "AI News Weekly",
+    "rss": "https://aiweekly.co/issues.rss"
+  },
+  {
+    "site": "arXiv cs.CL",
+    "rss": "https://export.arxiv.org/rss/cs.CL"
+  },
+  {
+    "site": "Import AI",
+    "rss": "https://importai.substack.com/feed"
+  },
+  {
+    "site": "The Rundown AI",
+    "rss": "https://www.therundown.ai/feed"
+  },
+  {
+    "site": "Turing Post",
+    "rss": "https://www.turingpost.com/feed"
+  },
+  {
+    "site": "TLDR AI",
+    "rss": "https://tldr.tech/ai/rss"
+  },
+  {
+    "site": "The Next Platform",
+    "rss": "https://www.nextplatform.com/feed/"
+  },
+  {
+    "site": "IEEE Spectrum AI",
+    "rss": "https://spectrum.ieee.org/rss/topic/artificial-intelligence.rss"
+  },
+  {
+    "site": "Wired AI",
+    "rss": "https://www.wired.com/feed/tag/artificial-intelligence/latest/rss"
+  },
+  {
+    "site": "THE DECODER",
+    "rss": "https://the-decoder.com/feed/"
+  },
+  {
+    "site": "Techmeme",
+    "rss": "https://techmeme.com/feed.xml"
+  },
+  {
+    "site": "Hacker News",
+    "rss": "https://news.ycombinator.com/rss"
+  },
+  {
+    "site": "Reddit r/LocalLLaMA",
+    "rss": "https://www.reddit.com/r/LocalLLaMA/.rss"
+  },
+  {
+    "site": "Simon Willison's Blog",
+    "rss": "https://simonwillison.net/atom/everything/"
+  },
+  {
+    "site": "Interconnects",
+    "rss": "https://interconnects.ai/feed"
+  },
+  {
+    "site": "TopAI.news",
+    "rss": "https://topai.news/feed"
+  },
+  {
+    "site": "Ben’s Bites",
+    "rss": "https://bensbites.co/feed"
+  },
+  {
+    "site": "The Neuron",
+    "rss": "https://www.theneuron.ai/newsletter/feed/"
+  },
+  {
+    "site": "Synced",
+    "rss": "https://syncedreview.com/feed/"
+  },
+  {
+    "site": "Towards Data Science",
+    "rss": "https://towardsdatascience.com/feed"
+  }
+]
